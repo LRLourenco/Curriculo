@@ -1,4 +1,5 @@
 /* ===== RESET ===== */
+/* ===== RESET ===== */
 * {
     margin: 0;
     padding: 0;
@@ -28,7 +29,6 @@ body {
     animation: gradiente 8s ease-in-out infinite alternate;
 }
 
-/* Linhas luminosas diagonais */
 .fundo-tecnologico::before,
 .fundo-tecnologico::after {
     content: "";
@@ -48,33 +48,24 @@ body {
 }
 
 @keyframes gradiente {
-    0% {
-        background-position: 0% 0%;
-    }
-    100% {
-        background-position: 100% 100%;
-    }
+    0% { background-position: 0% 0%; }
+    100% { background-position: 100% 100%; }
 }
 
 @keyframes linhas {
-    from {
-        transform: rotate(45deg) translateY(0);
-    }
-    to {
-        transform: rotate(45deg) translateY(-100%);
-    }
+    from { transform: rotate(45deg) translateY(0); }
+    to { transform: rotate(45deg) translateY(-100%); }
 }
 
 /* ===== CABEÇALHO ===== */
 .cabecalho {
     text-align: center;
     margin: 20px 0;
+    padding: 10px;
 }
 
 .cabecalho ol {
     list-style: none;
-    padding: 0;
-    margin: 0;
 }
 
 .cabecalho li {
@@ -90,6 +81,7 @@ body {
     display: inline;
     color: #00d8ff;
     transition: color 0.3s;
+    font-size: 1.2rem;
 }
 
 .cabecalho h2:hover {
@@ -106,12 +98,13 @@ body {
     backdrop-filter: blur(5px);
 }
 
-/* Imagem + texto lado a lado */
+/* Perfil */
 .perfil {
     display: flex;
     align-items: center;
     gap: 30px;
     flex-wrap: wrap;
+    justify-content: center;
 }
 
 .perfil img {
@@ -124,26 +117,23 @@ body {
 .texto {
     flex: 1;
     min-width: 250px;
+    max-width: 600px;
 }
 
 .texto h1 {
     margin-bottom: 10px;
     color: #00d8ff;
+    font-size: 1.8rem;
 }
 
 .texto p {
     margin-bottom: 10px;
     line-height: 1.6;
     color: #e2e2e2;
+    font-size: 1rem;
 }
 
-/* Responsividade */
-@media (max-width: 700px) {
-    .perfil {
-        flex-direction: column;
-        text-align: center;
-    }
-}
+/* ===== CONTATOS ===== */
 .contatos {
     display: flex;
     flex-direction: column; 
@@ -155,6 +145,7 @@ body {
 
 .contatos h2 {
     margin-bottom: 15px;
+    font-size: 1.4rem;
 }
 
 .contatos .icones {
@@ -162,14 +153,15 @@ body {
     justify-content: center;
     align-items: center;
     gap: 25px; 
+    flex-wrap: wrap;
 }
 
 .contatos img {
     width: 80px;
     height: 80px;
-    border-radius: 10px; /* opcional: bordas suaves */
-    object-fit: cover; /* garante proporções iguais */
-    background-color: white; /* fundo neutro se a imagem tiver transparência */
+    border-radius: 10px;
+    object-fit: cover;
+    background-color: white;
     padding: 5px;
     box-shadow: 0 0 10px #00d8ff44;
     transition: transform 0.3s ease;
@@ -179,3 +171,59 @@ body {
     transform: scale(1.1);
 }
 
+/* ===== RESPONSIVIDADE ===== */
+
+/* Tablets */
+@media (max-width: 1024px) {
+    .corpo main {
+        width: 85%;
+        padding: 30px;
+    }
+    .texto h1 {
+        font-size: 1.5rem;
+    }
+}
+
+/* Celulares */
+@media (max-width: 700px) {
+    .cabecalho li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .corpo main {
+        width: 90%;
+        padding: 25px;
+    }
+
+    .perfil {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .perfil img {
+        width: 180px;
+    }
+
+    .texto h1 {
+        font-size: 1.4rem;
+    }
+
+    .texto p {
+        font-size: 0.95rem;
+    }
+
+    .contatos img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .contatos h2 {
+        font-size: 1.2rem;
+    }
+}
+
+/* ===== SCROLL SUAVE ===== */
+html {
+    scroll-behavior: smooth;
+}
