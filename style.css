@@ -1,0 +1,181 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== FUNDO TECNOLÓGICO ===== */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #f1f1f1;
+    background-color: #0a0a0a;
+    position: relative;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* Fundo com gradiente animado e linhas */
+.fundo-tecnologico {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(120deg, #0a0a0a, #111827, #0a0a0a);
+    overflow: hidden;
+    z-index: -1;
+    animation: gradiente 8s ease-in-out infinite alternate;
+}
+
+/* Linhas luminosas diagonais */
+.fundo-tecnologico::before,
+.fundo-tecnologico::after {
+    content: "";
+    position: absolute;
+    width: 200%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #00d8ff, transparent);
+    top: 50%;
+    left: -50%;
+    opacity: 0.4;
+    animation: linhas 6s linear infinite;
+}
+
+.fundo-tecnologico::after {
+    animation-delay: 3s;
+    opacity: 0.2;
+}
+
+@keyframes gradiente {
+    0% {
+        background-position: 0% 0%;
+    }
+    100% {
+        background-position: 100% 100%;
+    }
+}
+
+@keyframes linhas {
+    from {
+        transform: rotate(45deg) translateY(0);
+    }
+    to {
+        transform: rotate(45deg) translateY(-100%);
+    }
+}
+
+/* ===== CABEÇALHO ===== */
+.cabecalho {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.cabecalho ol {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.cabecalho li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+.cabecalho a {
+    text-decoration: none;
+}
+
+.cabecalho h2 {
+    display: inline;
+    color: #00d8ff;
+    transition: color 0.3s;
+}
+
+.cabecalho h2:hover {
+    color: #08f7fe;
+}
+
+/* ===== CONTEÚDO PRINCIPAL ===== */
+.corpo main {
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 40px;
+    border-radius: 10px;
+    width: 70%;
+    margin: 40px auto;
+    backdrop-filter: blur(5px);
+}
+
+/* Imagem + texto lado a lado */
+.perfil {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.perfil img {
+    width: 250px;
+    border-radius: 10%;
+    border: 3px solid #001b66;
+    box-shadow: 0 0 15px #00d8ff66;
+}
+
+.texto {
+    flex: 1;
+    min-width: 250px;
+}
+
+.texto h1 {
+    margin-bottom: 10px;
+    color: #00d8ff;
+}
+
+.texto p {
+    margin-bottom: 10px;
+    line-height: 1.6;
+    color: #e2e2e2;
+}
+
+/* Responsividade */
+@media (max-width: 700px) {
+    .perfil {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+.contatos {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    margin-top: 40px;
+    text-align: center;
+    color: #00d8ff;
+}
+
+.contatos h2 {
+    margin-bottom: 15px;
+}
+
+.contatos .icones {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px; 
+}
+
+.contatos img {
+    width: 80px;
+    height: 80px;
+    border-radius: 10px; /* opcional: bordas suaves */
+    object-fit: cover; /* garante proporções iguais */
+    background-color: white; /* fundo neutro se a imagem tiver transparência */
+    padding: 5px;
+    box-shadow: 0 0 10px #00d8ff44;
+    transition: transform 0.3s ease;
+}
+
+.contatos img:hover {
+    transform: scale(1.1);
+}
+

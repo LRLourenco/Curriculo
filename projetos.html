@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo</title>
+    <link rel="stylesheet" href="proj.css">
+</head>
+<body>
+    <!-- Fundo animado tecnológico -->
+    <div class="fundo-tecnologico"></div>
+
+    <div class="cabecalho">
+        <header>
+            <ol>
+                <a href="index.html"><li><h2>Início</h2></li></a>
+                <a href="Mj.html"><li><h2>Minha jornada</h2></li></a>
+                <a href="projetos.html"><li><h2>Projetos</h2></li></a>
+            </ol>
+        </header>
+    </div>
+
+    <div class="corpo">
+        <main>
+           <section class="project-section">
+  <h1>Projeto: Análise de Desempenho de Vendas – Contoso Online</h1>
+
+  <h2>Visão Geral</h2>
+  <p>
+    Este projeto tem como objetivo <strong>transformar dados brutos de vendas em informações estratégicas</strong> sobre o desempenho financeiro da empresa fictícia <strong>Contoso Online</strong>, utilizando <strong>SQL</strong> para extração e tratamento de dados e <strong>Power BI</strong> para visualização e análise interativa.
+  </p>
+  <p>
+    A iniciativa foi pensada para demonstrar a capacidade de construir um fluxo completo de <strong>Business Intelligence (BI)</strong> — desde a coleta e modelagem dos dados até a criação de <strong>dashboards dinâmicos e orientados a decisões</strong>.
+  </p>
+
+  <h2>Etapa 1 – Preparação dos Dados (SQL Server)</h2>
+  <p>
+    O processo começa com uma consulta SQL que consolida informações de diferentes tabelas de um <strong>Data Warehouse</strong>. Foram unidas dimensões como <strong>Produto, Cliente, Loja, Região e Tempo</strong>, extraídas da tabela fato <code>FactOnlineSales</code>.
+  </p>
+
+  <ul>
+    <li><strong>Junções</strong> entre tabelas dimensionais e factuais;</li>
+    <li><strong>Agregações</strong> para calcular:
+      <ul>
+        <li>Quantidade Vendida (<code>SUM(SalesQuantity)</code>);</li>
+        <li>Total de Vendas (<code>SUM(UnitPrice * SalesQuantity)</code>);</li>
+        <li>Custo Total (<code>SUM(UnitCost * SalesQuantity)</code>);</li>
+        <li>Lucro (diferença entre Total de Vendas e Custo Total);</li>
+      </ul>
+    </li>
+    <li><strong>Agrupamento</strong> por Ano, Loja, Categoria, Produto e Região;</li>
+    <li><strong>Filtragem</strong> de registros nulos e <strong>ordenação</strong> por ano e total de vendas.</li>
+  </ul>
+<div class="img1">
+    <img src="img/Captura de tela 2025-11-02 222756.png" alt="">
+</div>
+  <p>O resultado dessa query foi exportado e utilizado como <strong>base de dados principal</strong> para a construção do dashboard.</p>
+
+  <h2>Etapa 2 – Análise e Visualização (Power BI)</h2>
+  <p>
+    Com os dados consolidados, foi desenvolvido um <strong>dashboard interativo</strong> para acompanhar o desempenho de vendas e rentabilidade entre os anos de <strong>2007 e 2009</strong>.
+  </p>
+
+  <ul>
+    <li><strong>Indicadores principais (KPIs):</strong> Faturamento Total, Custo Total, Lucro e Margem de Lucro;</li>
+    <li><strong>Gráficos de tendência:</strong> Evolução anual do custo e lucro;</li>
+    <li><strong>Comparativos por loja e país:</strong> Identificação das regiões mais lucrativas;</li>
+    <li><strong>Análise por categoria e produto:</strong> Principais contribuintes para o faturamento total.</li>
+  </ul>
+    <div class="imagemProjeto">
+        <img src="img/Captura de tela 2025-11-02 220405.png" alt="">
+    </div>
+
+    <br>
+     
+
+  <p>
+    Essas visualizações permitem identificar <strong>tendências de crescimento</strong>, <strong>diferenças regionais</strong> e <strong>produtos mais lucrativos</strong>, apoiando decisões estratégicas.
+  </p>
+
+  <h2>Principais Insights</h2>
+  <ul>
+    <li>Lojas da América do Norte apresentaram <strong>melhores margens de lucro</strong>;</li>
+    <li>O ano de <strong>2008</strong> foi o pico de faturamento;</li>
+    <li>Categorias com custos elevados ainda assim <strong>mantêm alta lucratividade</strong>.</li>
+  </ul>
+
+  <h2>Ferramentas Utilizadas</h2>
+  <ul>
+    <li><strong>SQL Server</strong> – Extração, tratamento e consolidação dos dados;</li>
+    <li><strong>Power BI</strong> – Criação de dashboards interativos e storytelling visual;</li>
+    <li><strong>Modelo Estrela (Star Schema)</strong> – Organização do Data Warehouse.</li>
+  </ul>
+
+  <h2>Resultados</h2>
+  <p>
+    O projeto demonstra o uso integrado de <strong>análise de dados, modelagem SQL e visualização estratégica</strong>, conectando dados técnicos a <strong>insights de negócio</strong> e destacando a aplicação prática das principais ferramentas de BI.
+  </p>
+</section>
+
+        </main>
+    </div>
+</body>
+</html>

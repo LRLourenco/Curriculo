@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo</title>
+    <link rel="stylesheet" href="mj.css">
+</head>
+<body>
+    <!-- Fundo animado tecnológico -->
+    <div class="fundo-tecnologico"></div>
+
+    <div class="cabecalho">
+        <header>
+            <ol>
+                <a href="index.html"><li><h2>Início</h2></li></a>
+                <a href="Mj.html"><li><h2>Minha jornada</h2></li></a>
+                <a href="projetos.html"><li><h2>Projetos</h2></li></a>
+            </ol>
+        </header>
+    </div>
+
+    
+<h1 class="titulo">Linha do Tempo Profissional</h1>
+
+  <div class="timeline">
+
+    <div class="container left">
+      <div class="content">
+        <h2>2025 – 2026 | FIAP</h2>
+        <h3>Tecnólogo em Data Science</h3>
+        <p>Foco em Estatística, Big Data, Banco de Dados, SQL, Python e Power BI.<br>
+        Desenvolvimento de raciocínio analítico e visão de negócios baseada em dados.</p>
+        <p><strong>Leonardo inicia uma nova fase</strong> voltada à ciência de dados, unindo técnica e propósito para transformar informação em impacto.</p>
+      </div>
+    </div>
+
+    <div class="container right">
+      <div class="content">
+        <h2>2023 – Atual | Minebea AccessSolutions do Brasil</h2>
+        <h3>Analista de Processos</h3>
+        <p>Responsável pela análise e otimização de processos industriais, com foco em eficiência e melhoria contínua.</p>
+        <ul>
+          <li>Condução de estudos de MTM (Métodos e Medição de Tempos);</li>
+          <li>Criação de fluxogramas e métodos de controle para linhas de montagem;</li>
+          <li>Definição de KPIs e acompanhamento de performance;</li>
+          <li>Desenvolvimento de dashboards e relatórios analíticos para suporte à decisão estratégica.</li>
+        </ul>
+        <p><em>Transforma complexidade em clareza — dados em produtividade.</em></p>
+      </div>
+    </div>
+
+    <div class="container left">
+      <div class="content">
+        <h2>2022 – 2023 | Minebea AccessSolutions do Brasil</h2>
+        <h3>Estagiário de Projetos</h3>
+        <p>Elaboração de instruções de trabalho, planos de controle e inspeção de produtos.<br>
+        Acompanhamento de tryouts, testes de performance e suporte ao desenvolvimento de novos produtos.</p>
+        <p><em>Primeira experiência prática na engenharia de processos, aprendendo que eficiência vem de método e colaboração.</em></p>
+      </div>
+    </div>
+
+    <div class="container right">
+      <div class="content">
+        <h2>2020 – 2021 | Artesana</h2>
+        <h3>Auxiliar de Logística</h3>
+        <p>Controle de estoques e gastos do setor, emissão de notas fiscais e conferência de materiais.<br>
+        Desenvolvimento de planilhas analíticas para controle de fluxo de materiais e custos.</p>
+        <p><em>Aqui nasceu o interesse por dados e planilhas — o início da curiosidade pela análise e pela automação.</em></p>
+      </div>
+    </div>
+
+    <div class="container left">
+      <div class="content">
+        <h2>2019 – 2020 | Niplan Engenharia</h2>
+        <h3>Estagiário de Cadeia de Suprimentos</h3>
+        <p>Criação e gestão de planilhas orçamentárias, elaboração de ordens de compra e serviços, e acompanhamento de cotações de materiais e fretes.</p>
+        <p><em>Aprendeu a enxergar processos como sistemas interconectados — onde cada dado conta uma história.</em></p>
+      </div>
+    </div>
+
+    <div class="container right">
+      <div class="content">
+        <h2>2018 – 2023 | Universidade São Judas Tadeu</h2>
+        <h3>Graduação em Engenharia Mecânica</h3>
+        <p>Formação em projetos, processos industriais e gestão de eficiência.</p>
+        <p><em>A engenharia o ensinou a pensar de forma sistêmica — e a transformar problemas complexos em soluções estruturadas.</em></p>
+      </div>
+    </div>
+
+    <div class="container left">
+      <div class="content">
+        <h2>2017 – 2018 | Scórpios Indústria Metalúrgica Ltda.</h2>
+        <h3>Aprendiz — Eletricista de Manutenção Eletroeletrônica</h3>
+        <p>Suporte à manutenção de prensas, robôs de solda e painéis elétricos.<br>
+        Atuação em manutenções corretivas e preventivas, desenvolvendo disciplina técnica e trabalho em equipe.</p>
+        <p><em>O início da jornada prática: compreender a base das operações industriais.</em></p>
+      </div>
+    </div>
+
+    <div class="container right">
+      <div class="content">
+        <h2>2017 – 2018 | SENAI A. Jacob Lafer</h2>
+        <h3>Aprendizagem Industrial — Eletricista de Manutenção Eletroeletrônica</h3>
+        <p>Treinamento prático em instalações elétricas, manutenção industrial e leitura de diagramas técnicos.</p>
+      </div>
+    </div>
+
+    <div class="container left">
+      <div class="content">
+        <h2>2015 – 2016 | SENAI Conde José Vicente de Azevedo</h2>
+        <h3>Técnico em Manutenção Automotiva</h3>
+        <p>Estudos sobre sistemas mecânicos e elétricos automotivos, fundamentos de manutenção e desempenho de máquinas.</p>
+        <p><em>Primeiro contato com o universo técnico — onde tudo começou.</em></p>
+      </div>
+    </div>
+
+  </div>
+ <!-- Botão de subir -->
+  <button id="btnTop">↑</button>
+
+  <!-- Script -->
+  <script>
+    // Animação ao rolar (fade-in)
+    const containers = document.querySelectorAll('.container');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+        }
+      });
+    }, { threshold: 0.2 });
+    containers.forEach(container => observer.observe(container));
+
+    // Botão de subir
+    const btnTop = document.getElementById('btnTop');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 300) {
+        btnTop.classList.add('visible');
+      } else {
+        btnTop.classList.remove('visible');
+      }
+    });
+    btnTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>
+
